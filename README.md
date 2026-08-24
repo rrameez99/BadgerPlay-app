@@ -87,6 +87,6 @@ playnow/
 
 ## Team
 - Rameez — Frontend
-- [Person 2] — Backend API
-- [Person 3] — Auth & Profiles
-- [Person 4] — Create/Join Flow
+- Subhash — Backend API
+- Mehul — Auth & Profiles
+- Harshit — Create/Join Flow
